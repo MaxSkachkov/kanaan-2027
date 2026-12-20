@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://maxskachkov.github.io/ptsk2/"><img src="media/kanaan-cover.webp" alt="KANAAN 2027 — языки, которые изменили письмо" width="100%"></a>
+<a href="https://maxskachkov.github.io/kanaan-2027/"><img src="media/kanaan-cover.webp" alt="KANAAN 2027 — языки, которые изменили письмо" width="100%"></a>
 
 # KANAAN 2027
 
 **Цифровой архив ханаанских языков и наследия письменности.**
 
-[**Открыть сайт →**](https://maxskachkov.github.io/ptsk2/) · [English README](../README.md)
+[**Открыть сайт →**](https://maxskachkov.github.io/kanaan-2027/) · [English README](../README.md)
 
 </div>
 
@@ -16,19 +16,19 @@ KANAAN объединяет историю древнего Леванта, ли
 
 | Раздел | Содержание |
 | --- | --- |
-| [Языки](https://maxskachkov.github.io/ptsk2/#languages) | Финикийский, пунический, древнееврейский, моавитский, аммонитский и эдомитский |
-| [История](https://maxskachkov.github.io/ptsk2/#history) | Исторические этапы и влияние письменности на последующие алфавиты |
-| [Надписи](https://maxskachkov.github.io/ptsk2/#archive) | Пять памятников, фотографии, контекст, источники |
-| [Алфавит](https://maxskachkov.github.io/ptsk2/#alphabet) | 22 финикийские буквы и интерактивный конструктор знаков |
-| [Источники](https://maxskachkov.github.io/ptsk2/#sources) | Научные и музейные справочные материалы |
+| [Языки](https://maxskachkov.github.io/kanaan-2027/#languages) | Финикийский, пунический, древнееврейский, моавитский, аммонитский и эдомитский |
+| [История](https://maxskachkov.github.io/kanaan-2027/#history) | Исторические этапы и влияние письменности на последующие алфавиты |
+| [Надписи](https://maxskachkov.github.io/kanaan-2027/#archive) | Пять памятников, фотографии, контекст, источники |
+| [Алфавит](https://maxskachkov.github.io/kanaan-2027/#alphabet) | 22 финикийские буквы и интерактивный конструктор знаков |
+| [Источники](https://maxskachkov.github.io/kanaan-2027/#sources) | Научные и музейные справочные материалы |
 
 ## Технологии
 
 HTML, CSS и JavaScript без фреймворков и платных API. Адаптивный интерфейс, локальные фотографии и шрифт, переключение русского и английского языков. Публикация через GitHub Pages из ветки `master`.
 
 ```bash
-git clone https://github.com/MaxSkachkov/ptsk2.git
-cd ptsk2
+git clone https://github.com/MaxSkachkov/kanaan-2027.git
+cd kanaan-2027
 python3 -m http.server 8000
 ```
 
@@ -49,6 +49,6 @@ python3 -m http.server 8000
 
 Следующий этап — расширение проверенного корпуса, развитие языковых страниц и образовательных инструментов, международная поисковая оптимизация и сотрудничество с профильными специалистами.
 
-Если заметили ошибку, [создайте issue](https://github.com/MaxSkachkov/ptsk2/issues) и по возможности приложите научный или музейный источник.
+Если заметили ошибку, [создайте issue](https://github.com/MaxSkachkov/kanaan-2027/issues) и по возможности приложите научный или музейный источник.
 
 Код, оригинальные тексты и визуальный стиль не получили общей открытой лицензии. У сторонних материалов — собственные лицензии.

@@ -4,7 +4,7 @@ KANAAN welcomes thoughtful corrections, documented historical information and im
 
 ## Report an issue
 
-Choose a [historical correction](https://github.com/MaxSkachkov/ptsk2/issues/new/choose) or feature proposal. Give a clear description and the affected page or section.
+Choose a [historical correction](https://github.com/MaxSkachkov/kanaan-2027/issues/new/choose) or feature proposal. Give a clear description and the affected page or section.
 
 For a historical correction, identify the specific claim, propose the corrected wording and cite a credible source. Uncertain readings should remain uncertain rather than be replaced with invented precision.
 

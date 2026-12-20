@@ -43,4 +43,4 @@ Do not generate fake artefact photographs, invented inscriptions, translations o
 
 ## References
 
-The website's [Sources section](https://maxskachkov.github.io/ptsk2/#sources) links to the sources used in its initial articles. The [asset credits](../assets/LICENSES.md) separately document visual rights.
+The website's [Sources section](https://maxskachkov.github.io/kanaan-2027/#sources) links to the sources used in its initial articles. The [asset credits](../assets/LICENSES.md) separately document visual rights.
