@@ -1,182 +1,194 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Mamon</title>
-    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
-    <link href="css/all.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/main.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KANAAN — Ханаанские языки и наследие письма</title>
+<meta name="description" content="Цифровой проект о ханаанских языках, древних надписях и истории алфавита. Изучите финикийский, пунический, древнееврейский и другие языки Леванта.">
+<meta name="theme-color" content="#161816">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KANAAN — Languages that shaped writing">
+<meta property="og:description" content="Explore the Canaanite languages, ancient inscriptions and the history of the alphabet.">
+<meta property="og:image" content="https://maxskachkov.github.io/ptsk2/assets/ahiram.webp">
+
+<style>
+@font-face{font-family:Phoenician;src:url('assets/phoenician.ttf') format('truetype');font-weight:400;font-display:swap}
+:root{--ink:#171b18;--bg:#181b18;--paper:#f0ede4;--light:#f5f0e5;--gold:#d8b57d;--muted:#a9aca1;--line:#393d35;--darkline:#d3d0c4;--max:1320px;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;color:var(--light);background:var(--bg);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button,a,input,select{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:5px}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #bc8248;outline-offset:4px}button:disabled{opacity:.5;cursor:not-allowed}img{display:block;width:100%;height:auto}h1,h2,h3,p,figure{margin:0}h1,h2{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.043em}h2{font-size:clamp(36px,4.7vw,68px)}h3{font-weight:600;line-height:1.25}small{font-size:12px}.wrap{max-width:var(--max);padding-inline:48px;margin:auto}.ph{font-family:Phoenician,'Noto Sans Phoenician','Segoe UI Historic',sans-serif;direction:rtl;unicode-bidi:isolate;font-weight:400}.cap{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;line-height:1.5}.gold{color:var(--gold)}.soft{color:var(--muted)}.skip{position:absolute;left:8px;top:-100px;z-index:20;background:var(--paper);color:var(--ink);padding:10px}.skip:focus{top:8px}.header{position:sticky;top:0;z-index:10;background:#181b18f5;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.navwrap{min-height:77px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;align-items:center;gap:11px;flex-shrink:0;text-decoration:none!important}.mark{width:37px;height:40px;line-height:40px;text-align:center;border:1px solid #6f644e;color:var(--gold);font-size:28px}.wordmark{font-size:22px;font-weight:700;letter-spacing:.14em;line-height:1}.year{display:block;font-size:9px;letter-spacing:.2em;color:var(--muted);margin-top:5px}.nav{display:flex;align-items:center;gap:26px;font-size:13px;color:#d4d7cc}.nav a:hover{color:var(--gold)}.lang{display:flex;align-items:center;border:1px solid var(--line);border-radius:3px;overflow:hidden}.lang button{border:0;background:transparent;color:var(--muted);font-size:11px;font-weight:700;padding:8px 11px}.lang button[aria-pressed=true]{color:var(--ink);background:var(--gold)}.menu{display:none;background:transparent;color:var(--light);border:1px solid var(--line);padding:7px 12px}.hero{padding-block:58px 25px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:stretch;min-height:530px}.hero-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:15px 0 30px}.hero h1{font-size:clamp(54px,6.65vw,99px);line-height:.98;margin:24px 0 26px;max-width:800px}.hero h1 em{font-weight:400;color:var(--gold)}.hero .lead{max-width:490px;font-size:18px;color:#c1c4b8;line-height:1.65}.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:12px 20px;font-size:13px;font-weight:700;border:1px solid transparent;border-radius:2px;text-decoration:none!important;transition:background .18s,color .18s,border .18s}.btn-primary{background:var(--gold);color:var(--ink)}.btn-primary:hover{background:#ecd3ac}.btn-outline{background:transparent;color:inherit;border-color:#65695e}.btn-outline:hover{border-color:var(--gold);color:var(--gold)}.hero-visual{margin:0;position:relative;min-height:500px;isolation:isolate;overflow:hidden;border:1px solid #494b40;background:#39382f;display:flex;flex-direction:column;justify-content:flex-end}.hero-visual>img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:49% 46%;filter:sepia(.26) brightness(.77) contrast(1.05);z-index:-2}.hero-visual:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0d100d33 0%,transparent 40%,#10150fef 100%);z-index:-1}.visual-top{position:absolute;top:20px;left:22px;right:22px;display:flex;justify-content:space-between;color:#f5e9d8;gap:20px}.visual-caption{padding:27px 28px}.visual-caption .ph{font-size:clamp(42px,5vw,66px);text-align:left;color:#e4c698;line-height:1.3}.visual-caption p{font-size:14px;color:#dfddd4;margin-top:8px}.visual-caption a{color:#e2d4bd;font-size:11px;display:inline-block;margin-top:8px}.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:32px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.fact{padding:21px 20px 21px 0;display:flex;gap:15px;align-items:center}.fact+.fact{border-left:1px solid var(--line);padding-left:24px}.fact strong{font-family:var(--serif);font-size:35px;font-weight:400;color:var(--gold);line-height:1}.fact span{font-size:13px;color:#c5c6bb;line-height:1.4}.section{padding-block:94px}.section-head{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:end;margin-bottom:37px}.section-head .cap{margin-bottom:13px}.section-head p{max-width:540px;font-size:16px;line-height:1.7}.paper{background:var(--paper);color:var(--ink)}.paper .cap{color:#80653e}.paper .section-head p{color:#62665b}.dark .section-head p{color:#b4b8ac}.familyline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:23px;font-size:13px;color:#6b6b5d}.familyline span{padding:7px 13px;border:1px solid #d5cfbf}.familyline strong{color:#f5f1e7;background:var(--ink);font-weight:500;padding:8px 13px}.languages{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--darkline);border-left:1px solid var(--darkline)}.language-card{position:relative;min-height:215px;padding:25px;border-right:1px solid var(--darkline);border-bottom:1px solid var(--darkline);display:flex;flex-direction:column;align-items:flex-start;gap:11px}.language-card:hover{background:#e8e1d3}.language-card .script{font-family:Phoenician,'Noto Sans Phoenician',sans-serif;font-size:36px;color:#796444;line-height:1;min-height:44px}.language-card .script.he{font-family:Arial,sans-serif;font-size:32px}.language-card h3{font-family:var(--serif);font-size:27px;font-weight:400}.language-card p{font-size:14px;color:#626359}.language-card .place{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7a6244;margin-top:auto}.note{border-left:2px solid #ae9063;padding-left:17px;font-size:14px;color:#66685d;margin-top:23px;max-width:900px}.dark .note{color:#afb1a7}.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);margin-top:38px}.era{padding:24px 25px 0 0;position:relative}.era:before{content:'';height:7px;width:7px;border-radius:50%;background:var(--gold);position:absolute;top:-4px;left:0}.era+.era{padding-left:22px;border-left:1px solid var(--line)}.era+.era:before{left:22px}.era time{color:var(--gold);font-family:var(--serif);font-size:29px;display:block;margin-bottom:10px}.era h3{font-size:17px;margin-bottom:10px}.era p{font-size:14px;color:#acb0a3}.impact{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center;margin-top:52px;padding-top:45px;border-top:1px solid var(--line)}.impact p{max-width:490px;color:#b5b7aa;margin:16px 0 0}.lineage{display:grid;grid-template-columns:repeat(4,1fr);align-items:stretch;border:1px solid #4d5147}.lineage>div{padding:22px 12px;text-align:center;min-width:0}.lineage>div+div{border-left:1px solid #4d5147}.lineage b{display:block;font-family:var(--serif);font-weight:400;font-size:55px;line-height:1.3;color:#e1c49b}.lineage b.ph{font-family:Phoenician;font-size:51px}.lineage span{font-size:12px;color:#a8ab9f}.lineage-caption{font-size:12px;color:#9da091;margin-top:12px}
+.filters{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 12px;align-items:center;flex-wrap:wrap}.filter{color:#626359;border:1px solid #c8c3b4;padding:8px 14px;background:transparent;border-radius:2px;font-size:13px;white-space:nowrap}.filter[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}.archive-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:16px}.artifact{display:flex;flex-direction:column;min-width:0;border:1px solid var(--darkline);background:#f9f6ec}.artifact[hidden]{display:none}.artifact figure{height:225px;background:#d7cdb9;overflow:hidden;position:relative}.artifact img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.artifact:hover img{transform:scale(1.03)}.artifact .wide img{object-fit:contain;background:#c9c3b6}.artifact .mesha img{object-position:center 42%}.artifact .meta{display:flex;flex-direction:column;gap:10px;padding:22px;flex:1}.artifact h3{font-family:var(--serif);font-size:27px;font-weight:400}.artifact p{color:#63645a;font-size:14px}.artifact .details{margin-top:auto;align-self:start;border:none;border-bottom:1px solid #95815e;background:none;color:var(--ink);padding:11px 0 5px;text-align:left;font-weight:700;font-size:13px}.artifact .caption{font-size:11px;font-weight:700;letter-spacing:.08em;color:#846a48;text-transform:uppercase}.artifact .source{color:#78796d;font-size:11px;line-height:1.45}.quote{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;background:#ded6c5;padding:30px;margin-top:30px}.quote .ph{font-size:42px;line-height:1.3;text-align:right}.quote .quote-translation{font-family:var(--serif);font-size:32px;line-height:1.2}.quote .roman{font-size:15px;color:#625b4f;margin-top:8px}.quote .note{margin-top:12px;font-size:12px}.workbench{display:grid;grid-template-columns:1.25fr .75fr;gap:22px}.letters{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-content:start}.glyph{position:relative;min-width:0;min-height:91px;background:#20251f;color:var(--light);border:1px solid #42483d;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:11px 3px;gap:8px}.glyph:hover,.glyph[aria-pressed=true]{border-color:var(--gold);background:#343526;color:#e8c99a}.glyph .ph{font-size:38px;line-height:1}.glyph .trans{font-size:12px;color:#b0b3a5}.inspector{border:1px solid #4a4b40;background:#20241f;padding:27px;display:flex;flex-direction:column;gap:17px}.inspect-symbol{color:var(--gold);font-size:88px;line-height:1.15;display:flex;align-items:center;justify-content:center;min-height:115px;border-bottom:1px solid #4a4b40}.inspector h3{font-family:var(--serif);font-size:32px;font-weight:400}.inspect-data{display:grid;grid-template-columns:1fr 1fr;gap:10px 15px}.inspect-data div{display:flex;flex-direction:column;gap:4px;min-width:0}.inspect-data dt{font-size:11px;color:#a9ac9f}.inspect-data dd{margin:0;font-size:20px}.inspector .btn{width:100%;margin-top:auto}.composer{border:1px solid #4a4b40;margin-top:22px;padding:25px;display:grid;gap:15px}.composer-header{display:flex;justify-content:space-between;align-items:start;gap:12px;flex-wrap:wrap}.composer h3{font-family:var(--serif);font-size:26px;font-weight:400}.composer p{color:#aeb2a5;font-size:13px}.composer textarea{width:100%;min-height:120px;resize:vertical;border:1px solid #44493f;background:#10150f;color:var(--gold);font-size:40px;line-height:1.5;padding:16px;font-family:Phoenician,'Noto Sans Phoenician',sans-serif}.composer .tools{display:flex;gap:8px;flex-wrap:wrap}.tool{padding:9px 13px;background:transparent;color:#e5e5d8;border:1px solid #55594e;font-size:13px;border-radius:2px}.tool:hover{border-color:var(--gold)}.fontcheck{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#b4b7aa;font-size:12px}.fontcheck button{border:none;background:none;color:var(--gold);padding:6px 0;text-decoration:underline}.fontcheck [data-state=warn]{color:#e0ba82}.fontcheck [data-state=ok]{color:#a9c9a1}.sources{display:grid;grid-template-columns:1fr 1fr;gap:40px}.source-list{display:grid;gap:0}.source-list a{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:17px 0;border-bottom:1px solid #c6c2b5;font-size:15px}.source-list a:first-child{border-top:1px solid #c6c2b5}.source-list span{font-size:12px;color:#80653e}.sources p{color:#65695d;line-height:1.7}.credits{margin-top:26px}.credits summary{cursor:pointer;color:#66573e;font-size:14px;font-weight:700}.credits ul{padding-left:18px;color:#65695d;font-size:12px}.credits a{text-decoration:underline}.footer{padding:35px 0}.footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:22px}.footer p{font-size:12px;color:var(--muted);max-width:610px}.footer a:focus-visible{outline-color:var(--gold)}
+dialog{background:var(--paper);color:var(--ink);border:1px solid #86795f;max-width:720px;width:calc(100% - 32px);max-height:90vh;padding:0;box-shadow:0 20px 100px #0008;overflow:auto}dialog::backdrop{background:#10140edb;backdrop-filter:blur(4px)}.dialog-body{padding:30px;display:grid;gap:16px}.dialog-top{display:flex;align-items:start;justify-content:space-between;gap:20px}.dialog-top h2{font-size:38px}.close{font-size:20px;background:none;border:1px solid #b2ad9e;width:38px;height:38px;flex-shrink:0}.dialog-body img{max-height:330px;object-fit:contain;background:#d2ccbd}.dialog-body .dialog-links{display:flex;gap:12px;flex-wrap:wrap}.dialog-body a{font-size:13px;text-decoration:underline}.dialog-body .dialog-credit{font-size:11px;color:#78796d}.noscript{padding:16px 48px;background:#e6c797;color:#25251e}
+@media(min-width:1450px){.hero-grid{min-height:580px}}@media(max-width:1050px){.wrap{padding-inline:32px}.nav{gap:16px}.hero-grid{gap:24px;min-height:470px}.hero-visual{min-height:460px}.hero h1{font-size:clamp(45px,7vw,75px)}.archive-grid{grid-template-columns:repeat(2,1fr)}.section{padding-block:72px}.impact{gap:32px}}
+@media(max-width:760px){html{scroll-padding-top:70px}.wrap{padding-inline:20px}.navwrap{min-height:66px;gap:12px}.brand{margin-right:auto}.wordmark{font-size:18px}.mark{width:32px;height:35px;font-size:24px;line-height:35px}.year{font-size:8px}.menu{display:block;font-size:13px}.nav{display:none;position:absolute;top:100%;left:0;right:0;background:#1c211b;border-bottom:1px solid var(--line);padding:20px;flex-direction:column;align-items:stretch;gap:4px}.nav.open{display:flex}.nav a{padding:11px}.hero{padding-block:29px 20px}.hero-grid{grid-template-columns:1fr;gap:20px;min-height:0}.hero-copy{padding:14px 0 7px}.hero h1{font-size:clamp(44px,11vw,72px);margin:18px 0 21px}.hero .lead{font-size:16px}.actions{margin-top:22px}.hero-visual{min-height:345px}.visual-caption{padding:18px}.visual-top{top:13px;left:15px;right:15px}.facts{margin-top:22px}.fact{gap:8px;flex-direction:column;align-items:flex-start;padding:15px 8px 15px 0}.fact+.fact{padding-left:12px}.fact strong{font-size:29px}.fact span{font-size:11px}.section{padding-block:54px}.section-head{grid-template-columns:1fr;gap:17px;margin-bottom:25px}.section-head h2{font-size:42px}.section-head p{font-size:15px}.languages{grid-template-columns:repeat(2,1fr)}.language-card{min-height:190px;padding:17px}.language-card h3{font-size:24px}.language-card p{font-size:13px}.timeline{grid-template-columns:1fr 1fr;gap:25px 0}.era{padding-right:16px;padding-top:18px}.era+.era{padding-left:15px}.era+.era:before{left:15px}.era:nth-child(3){border-left:0;padding-left:0}.era:nth-child(3):before{left:0}.era time{font-size:25px}.impact{grid-template-columns:1fr;gap:22px;margin-top:35px;padding-top:30px}.lineage>div{padding:12px 5px}.lineage b{font-size:43px}.lineage b.ph{font-size:40px}.lineage span{font-size:10px}.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.artifact figure{height:155px}.artifact .meta{padding:13px}.artifact h3{font-size:22px}.artifact .caption{font-size:10px}.artifact .source{font-size:10px}.quote{grid-template-columns:1fr;padding:20px;gap:10px}.quote .ph{text-align:right;font-size:34px}.quote .quote-translation{font-size:28px}.workbench{grid-template-columns:1fr;gap:16px}.letters{grid-template-columns:repeat(6,1fr);gap:5px}.glyph{min-height:72px;padding:8px 2px;gap:5px}.glyph .ph{font-size:32px}.glyph .trans{font-size:11px}.inspector{padding:20px}.inspect-symbol{min-height:82px;font-size:70px}.composer{padding:15px}.composer textarea{font-size:30px}.sources{grid-template-columns:1fr;gap:24px}.footer .wrap{align-items:flex-start;flex-direction:column}.dialog-body{padding:20px}.dialog-top h2{font-size:28px}}
+@media(max-width:430px){.wrap{padding-inline:17px}.lang button{padding:7px 8px}.menu{padding:7px 9px}.navwrap{gap:8px}.hero-visual{min-height:300px}.actions .btn{padding:10px 12px;font-size:12px}.archive-grid{grid-template-columns:1fr}.artifact figure{height:220px}.artifact .meta{padding:18px}.languages{grid-template-columns:1fr}.language-card{min-height:0}.language-card .place{margin-top:3px}.fontcheck{align-items:flex-start}.letters{grid-template-columns:repeat(5,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style>
 </head>
-
 <body>
-    <header>
-        <div class="header" id="header">
-            <a href="" class="logo">
-                <span class="logo_img"></span><span class="logo-text">mamon</span></a>
-            <nav>
-                <ul class="nav">
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#clients">Client</a></li>
-                    <li><a href="#team">Our team</a></li>
-                    <li><button class="nav_btn" type="button"><a href="mailto:skachkovmaximus@gmail.com" target="_blank">Contact Us</a></button></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-    <div class="page">
-        <div class="wrap">
-            <h1 class="title_main">We're an independent development agency</h1>
-            <p class="text-main">We understand the intricacies of web development inside-out. That's why we build rock-solid Mobile and Web applications enriched with user-centered visual experiences.</p>
-            <button type="button" class="button"><a href="mailto:skachkovmaximus@gmail.com" target="_blank">Contact Us</a></button>
-        </div>
-    </div>
-    <div class="page page-top" id="services">
-        <div class="wrap">
-            <h2>OUR SERVICES</h2>
-            <div class="services">
-                <div class="services-item">
-                    <div class="services-img"><img src="img/phone-1.svg" alt="icon"></div>
-                    <div class="services_text">
-                        <h3>Mobile Development</h3>
-                        <p>We develop mobile apps for all contemporary mobile platforms. Mamon team builds native and cross-platform solutions.</p>
-                    </div>
-                </div>
-                <div class="services-item">
-                    <div class="services-img"><img src="img/monitor-1.svg" alt="icon"></div>
-                    <div class="services_text">
-                        <h3>Web Development</h3>
-                        <p>Mamon offers full range of services from various CMS and frameworks based websites to complex ERP/CRM solutions and e-commerce stores.</p>
-                    </div>
-                </div>
-                <div class="services-item">
-                    <div class="services-img"><img src="img/layers-1.svg" alt="icon"></div>
-                    <div class="services_text">
-                        <h3>Product Design</h3>
-                        <p>We create design given the product audience, goal, business domain, technology and the platform for the solution.</p>
-                    </div>
-                </div>
-                <div class="services-item">
-                    <div class="services-img"><img src="img/list-1.svg" alt="icon"></div>
-                    <div class="services_text">
-                        <h3>Quality Assurance</h3>
-                        <p>Our QA team ensures high standard of quality of products delivered.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="page page-top" id="clients">
-        <div class="wrap">
-            <h2>OUR CLIENTS</h2>
-            <div class="clients">
-                <div class="clients-item"><img src="img/logo-1.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-2.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-3.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-4.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-5.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-6.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-7.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-8.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-9.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-10.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-11.svg" alt="company_logo"></div>
-                <div class="clients-item"><img src="img/logo-12.svg" alt="company_logo"></div>
-            </div>
-        </div>
-    </div>
-
-    <div class="page page-top" id="team">
-        <div class="wrap">
-            <h2>OUR TEAM</h2>
-            <div class="team">
-                <div class="team-item">
-                    <img src="img/vadim.png" alt="">
-                    <div>
-                        <h3>Vadim</h3>
-                        <p>Managing Director</p>
-                    </div>
-                </div>
-                <div class="team-item">
-                    <img src="img/sergey.png" alt="photo_team">
-                    <div>
-                        <h3>Sergey</h3>
-                        <p>Technology Director</p>
-                    </div>
-                </div>
-                <div class="team-item">
-                    <img src="img/andrey.png" alt="photo_team">
-                    <div>
-                        <h3>Andrey</h3>
-                        <p>Front-end Developer</p>
-                    </div>
-                </div>
-                <div class="team-item">
-                    <img src="img/alex.png" alt="photo_team">
-                    <div>
-                        <h3>Alex</h3>
-                        <p>Front-end Developer</p>
-                    </div>
-                </div>
-                <div class="team-item">
-                    <img src="img/agneshka.png" alt="photo_team">
-                    <div>
-                        <h3>Agneshka</h3>
-                        <p>Mobile Developer</p>
-                    </div>
-                </div>
-                <div class="team-item">
-                    <img src="img/dmitry.png" alt="photo_team">
-                    <div>
-                        <h3>Dmitry</h3>
-                        <p>Back-end Developer</p>
-                    </div>
-                </div>
-                <div class="team-item">
-                    <img src="img/artyom.png" alt="photo_team">
-                    <div>
-                        <h3>Artyom</h3>
-                        <p>Back-end Developer</p>
-                    </div>
-                </div>
-                <div class="team-item">
-                    <img src="img/eugen.png" alt="photo_team">
-                    <div>
-                        <h3>Eugen</h3>
-                        <p>Product Designer</p>
-                    </div>
-                </div>
-                <div class="team-item">
-                    <img src="img/tom.png" alt="photo_team">
-                    <div>
-                        <h3>Tom</h3>
-                        <p>Product Designer</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <footer>
-        <div class="footer">
-            <div class="wrap box-footer">
-                <a href=""><img src="img/logo.svg" alt="logo"></a>
-                <span class="dev"><a href="https://codepen.io/skachkovdesign" target="_blank">2020 skachkovdesign</a></span>
-                <ul class="social">
-                    <li><a href="https://github.com/MaxSkachkov/ptsk2" target="_blank"><i class="fab fa-github"></i></a></li>
-                    <li><a href="https://www.behance.net/maxskachkov" target="_blank"><i class="fab fa-behance"></i></a></li>
-                    <li><a href="https://www.linkedin.com/in/maksymskachkov/" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
-                    <li><a href="https://codepen.io/skachkovdesign" target="_blank"><i class="fab fa-codepen"></i></a></li>
-                    <li><a class="up" href="#header"><i class="fas fa-chevron-circle-up"></i></a></li>
-                </ul>
-            </div>
-        </div>
-    </footer>
-    <script defer src="js/all.js"></script>
-</body>
-
-</html>
+<a class="skip" href="#main" data-en="Skip to content">К содержанию</a>
+<header class="header">
+<div class="wrap navwrap">
+<a href="#top" class="brand" aria-label="KANAAN"><span class="mark ph" aria-hidden="true">𐤊</span><span class="wordmark">KANAAN<span class="year">2027 / DIGITAL ARCHIVE</span></span></a>
+<nav class="nav" id="nav" aria-label="Главное меню">
+<a href="#languages" data-en="Languages">Языки</a><a href="#history" data-en="History">История</a><a href="#archive" data-en="Inscriptions">Надписи</a><a href="#alphabet" data-en="Alphabet">Алфавит</a><a href="#sources" data-en="Sources">Источники</a>
+</nav>
+<div class="lang" aria-label="Language"><button type="button" id="ru" aria-pressed="true" lang="ru">RU</button><button type="button" id="en" aria-pressed="false" lang="en">EN</button></div>
+<button class="menu" id="menu" type="button" aria-controls="nav" aria-expanded="false" data-en="Menu">Меню</button>
+</div>
+</header>
+<noscript><div class="noscript">Содержание доступно без JavaScript; для интерактивного алфавита и переключения языка включите JavaScript. / Enable JavaScript for the interactive alphabet and language switch.</div></noscript>
+<main id="main">
+<section class="hero wrap" id="top">
+<div class="hero-grid">
+<div class="hero-copy">
+<p class="cap gold" data-en="Levant · Mediterranean · Written heritage">Левант · Средиземноморье · Наследие письма</p>
+<h1><span data-en="The languages that">Языки, которые</span> <em data-en="shaped writing.">изменили письмо.</em></h1>
+<p class="lead" data-en="Discover the Canaanite languages: from the ancient cities of the Levant to the alphabets, texts and cultures that connect our world.">Откройте ханаанские языки: от древних городов Леванта до алфавитов, текстов и культур, связывающих наш мир.</p>
+<div class="actions"><a class="btn btn-primary" href="#languages"><span data-en="Explore the languages">Исследовать языки</span> ↗</a><a class="btn btn-outline" href="#alphabet" data-en="Try the alphabet">Попробовать алфавит</a></div>
+</div>
+<figure class="hero-visual">
+<img src="assets/ahiram.webp" alt="Архивная фотография саркофага Ахирама в Библе" fetchpriority="high" width="1400" height="966">
+<div class="visual-top"><span class="cap" data-en="From the archive">Из архива</span><span class="cap" data-en="Byblos · Lebanon">Библ · Ливан</span></div>
+<figcaption class="visual-caption">
+<div class="ph" dir="rtl" aria-label="K N AIN N">𐤊𐤍𐤏𐤍</div>
+<p data-en="Sarcophagus of Ahiram · date disputed">Саркофаг Ахирама · датировка дискуссионна</p>
+<a href="https://commons.wikimedia.org/wiki/File:Ahiram_sarcophag_from_Biblos_XIII-XBC.jpg" target="_blank" rel="noopener" data-en="Matson Photo Service, 1936 · Public domain ↗">Matson Photo Service, 1936 · общественное достояние ↗</a>
+</figcaption>
+</figure>
+</div>
+<div class="facts">
+<div class="fact"><strong>22</strong><span data-en="letters in the Phoenician alphabet">буквы финикийского алфавита</span></div>
+<div class="fact"><strong>II–I</strong><span data-en="millennia BCE · early written records">тысячелетия до н. э. · ранние свидетельства</span></div>
+<div class="fact"><strong>RTL</strong><span data-en="a right-to-left writing tradition">традиция письма справа налево</span></div>
+</div>
+</section>
+<section class="section paper" id="languages">
+<div class="wrap">
+<div class="section-head"><div><p class="cap" data-en="Linguistic atlas">Лингвистический атлас</p><h2 data-en="One family. Many voices.">Одна семья. Много голосов.</h2></div><p data-en="Canaanite is not simply another name for Phoenician. It describes a group of closely related Northwest Semitic languages and dialects, preserved in inscriptions, literary traditions and the living Hebrew language.">Ханаанские языки — не просто другое название финикийского. Это группа близкородственных северо-западных семитских языков и диалектов, известных по надписям, литературной традиции и живому ивриту.</p></div>
+<div class="familyline"><span data-en="Semitic languages">Семитские языки</span> › <span data-en="Northwest Semitic">Северо-западные семитские</span> › <strong data-en="Canaanite">Ханаанские</strong></div>
+<div class="languages">
+<article class="language-card"><div class="script ph" aria-hidden="true">𐤂𐤁𐤋</div><h3 data-en="Phoenician">Финикийский</h3><p data-en="The coastal cities of Byblos, Sidon and Tyre; inscriptions and maritime trade spread this writing tradition far beyond the Levant.">Язык прибрежных городов Библа, Сидона и Тира; письменная традиция распространилась далеко за пределы Леванта.</p><span class="place" data-en="Eastern Mediterranean">Восточное Средиземноморье</span></article>
+<article class="language-card"><div class="script ph" aria-hidden="true">𐤒𐤓𐤕</div><h3 data-en="Punic">Пунический</h3><p data-en="A western development of Phoenician, particularly associated with Carthage and its Mediterranean network.">Западное развитие финикийского, особенно связанное с Карфагеном и его средиземноморской сетью.</p><span class="place" data-en="North Africa · Western Mediterranean">Северная Африка · Западное Средиземноморье</span></article>
+<article class="language-card"><div class="script he" dir="rtl" aria-hidden="true">עברית</div><h3 data-en="Hebrew">Древнееврейский</h3><p data-en="The language of ancient Israel and Judah, biblical texts and numerous inscriptions; Hebrew continues as a living modern language.">Язык древних Израиля и Иудеи, библейских текстов и надписей; его современное продолжение — живой иврит.</p><span class="place" data-en="Southern Levant">Южный Левант</span></article>
+<article class="language-card"><div class="script ph" aria-hidden="true">𐤌𐤀𐤁</div><h3 data-en="Moabite">Моавитский</h3><p data-en="Closely related to Hebrew, best known through the ninth-century BCE Mesha Stele and a small body of inscriptions.">Близкий к древнееврейскому язык, известный прежде всего по стеле Меши IX века до н. э. и небольшому корпусу надписей.</p><span class="place" data-en="Moab · present-day Jordan">Моав · современная Иордания</span></article>
+<article class="language-card"><div class="script ph" aria-hidden="true">𐤏𐤌𐤍</div><h3 data-en="Ammonite">Аммонитский</h3><p data-en="Attested in inscriptions and personal names from the ancient kingdom of Ammon. The surviving corpus is limited.">Засвидетельствован в надписях и личных именах царства Аммон. Сохранившийся корпус невелик.</p><span class="place" data-en="Ammon · present-day Jordan">Аммон · современная Иордания</span></article>
+<article class="language-card"><div class="script ph" aria-hidden="true">𐤀𐤃𐤌</div><h3 data-en="Edomite">Эдомитский</h3><p data-en="Known from a small number of Iron Age inscriptions and names connected with the kingdom of Edom.">Известен по немногочисленным надписям и именам железного века, связанным с царством Эдом.</p><span class="place" data-en="Edom · southern Transjordan">Эдом · Южное Заиорданье</span></article>
+</div>
+<p class="note" data-en="The six entries are an introduction, not an exhaustive taxonomy. Punic is a continuation of Phoenician; scholars also study earlier Amarna Canaanite and other less securely classified varieties. The letterforms above are modern typographic representations, not facsimiles. Aramaic is a related but distinct branch.">Шесть языков и разновидностей — введение, а не исчерпывающая классификация. Пунический продолжает финикийский; исследователи изучают также более ранний амарнский ханаанский и другие спорно классифицируемые разновидности. Знаки на карточках — современное типографическое представление, не факсимиле. Арамейский — родственная, но отдельная ветвь.</p>
+</div>
+</section>
+<section class="section dark" id="history">
+<div class="wrap">
+<div class="section-head"><div><p class="cap gold" data-en="History & influence">История и влияние</p><h2 data-en="From the Levant to the world">Из Леванта — в мир</h2></div><p data-en="Languages travelled with people, trade and stories. A compact system of consonant signs became one of the most consequential traditions in the history of writing.">Языки распространялись вместе с людьми, торговлей и историями. Компактная система согласных знаков стала одной из самых влиятельных традиций в истории письма.</p></div>
+<div class="timeline">
+<article class="era"><time data-en="II millennium BCE">II тыс. до н. э.</time><h3 data-en="Early alphabetic writing">Раннее алфавитное письмо</h3><p data-en="Early alphabetic inscriptions and Canaanite elements in the Akkadian Amarna correspondence illuminate the languages of the region.">Ранние алфавитные надписи и ханаанские элементы в аккадской амарнской переписке свидетельствуют о языках региона.</p></article>
+<article class="era"><time data-en="XI–IX c. BCE">XI–IX вв. до н. э.</time><h3 data-en="City-states">Города-государства</h3><p data-en="Phoenician inscriptions become prominent in coastal centres; distinct Canaanite writing traditions are attested inland.">Финикийские надписи появляются в прибрежных центрах, а в глубине региона засвидетельствованы другие ханаанские письменные традиции.</p></article>
+<article class="era"><time data-en="IX–VII c. BCE">IX–VII вв. до н. э.</time><h3 data-en="Mediterranean networks">Средиземноморские связи</h3><p data-en="Phoenician sailors establish contacts and settlements across the Mediterranean. Greek alphabetic writing develops from a West Semitic model.">Финикийские мореплаватели создают связи и поселения по Средиземноморью. Греческое алфавитное письмо развивается на западносемитской основе.</p></article>
+<article class="era"><time data-en="I millennium BCE">I тыс. до н. э.</time><h3 data-en="Divergent traditions">Разные традиции</h3><p data-en="Punic flourishes in the west; Hebrew develops its literary and religious heritage. Later scripts take separate paths.">Пунический развивается на западе; древнееврейский — в литературной и религиозной традициях. Позднейшие письменности идут разными путями.</p></article>
+</div>
+<div class="impact"><div><p class="cap gold" data-en="A shared ancestry">Общее наследие</p><h2 data-en="The journey of a letter">Путешествие буквы</h2><p data-en="The Greek alphabet adapted West Semitic signs, including the use of some for vowels. Greek forms influenced Etruscan and Latin writing, and much later Cyrillic. This is a history of scripts—not a claim that the languages descend from Phoenician.">Греческий алфавит адаптировал западносемитские знаки, в том числе для записи гласных. Греческие формы повлияли на этрусское, латинское, а значительно позднее — на кириллическое письмо. Это родство письменностей, а не происхождение самих языков от финикийского.</p></div>
+<div><div class="lineage" aria-label="Historical letter forms"><div><b class="ph">𐤀</b><span data-en="Phoenician">Финикийское</span></div><div><b>Α</b><span data-en="Greek">Греческое</span></div><div><b>A</b><span data-en="Latin">Латинское</span></div><div><b>А</b><span data-en="Cyrillic">Кириллица</span></div></div><p class="lineage-caption" data-en="Illustrative comparison of related forms, not a direct linear sequence.">Сопоставление родственных форм, а не прямая линейная цепочка.</p></div></div>
+</div>
+</section>
+<section class="section paper" id="archive">
+<div class="wrap">
+<div class="section-head"><div><p class="cap" data-en="Epigraphic collection">Эпиграфическая коллекция</p><h2 data-en="What the stones remember">Что помнят камни</h2></div><p data-en="Objects that survived centuries preserve names, political accounts, religious dedications and daily life. Each record links to its source; photographs are authentic archival or museum photographs.">Предметы, пережившие столетия, сохраняют имена, политические свидетельства, посвящения и повседневность. У каждой записи есть источник; фотографии подлинные архивные или музейные.</p></div>
+<div class="filters" role="group" aria-label="Фильтр по языку">
+<button class="filter" type="button" data-filter="all" aria-pressed="true" data-en="All inscriptions">Все надписи</button><button class="filter" type="button" data-filter="ph" aria-pressed="false" data-en="Phoenician">Финикийские</button><button class="filter" type="button" data-filter="mo" aria-pressed="false" data-en="Moabite">Моавитские</button><button class="filter" type="button" data-filter="he" aria-pressed="false" data-en="Hebrew">Древнееврейские</button><button class="filter" type="button" data-filter="pu" aria-pressed="false" data-en="Punic">Пунические</button>
+</div>
+<div class="archive-grid" id="archive-grid">
+<article class="artifact" data-category="ph"><figure><img src="assets/ahiram.webp" alt="Саркофаг Ахирама" loading="lazy" width="1400" height="966"></figure><div class="meta"><span class="caption" data-en="Phoenician · date disputed">Финикийский · датировка спорна</span><h3 data-en="Sarcophagus of Ahiram">Саркофаг Ахирама</h3><p data-en="The royal necropolis at Byblos preserves an early and important Phoenician funerary inscription.">Царский некрополь Библа сохранил раннюю и важную финикийскую погребальную надпись.</p><span class="source" data-en="Byblos · National Museum of Beirut">Библ · Национальный музей Бейрута</span><button class="details" data-artifact="ahiram" type="button" data-en="Explore the object ↗">Изучить находку ↗</button></div></article>
+<article class="artifact" data-category="mo"><figure class="mesha"><img src="assets/mesha.webp" alt="Стела Меши, Лувр" loading="lazy" width="822" height="1100"></figure><div class="meta"><span class="caption" data-en="Moabite · 9th c. BCE">Моавитский · IX век до н. э.</span><h3 data-en="Mesha Stele">Стела Меши</h3><p data-en="A basalt monument with 34 lines recounting the deeds of King Mesha of Moab.">Базальтовый памятник с 34 строками о деяниях моавитского царя Меши.</p><span class="source" data-en="Dhiban · Louvre, AO 5066">Дибан · Лувр, AO 5066</span><button class="details" data-artifact="mesha" type="button" data-en="Explore the object ↗">Изучить находку ↗</button></div></article>
+<article class="artifact" data-category="he"><figure class="wide"><img src="assets/siloam.webp" alt="Силоамская надпись" loading="lazy" width="1000" height="471"></figure><div class="meta"><span class="caption" data-en="Hebrew · late 8th c. BCE">Древнееврейский · конец VIII века до н. э.</span><h3 data-en="Siloam Inscription">Силоамская надпись</h3><p data-en="A rare account of the meeting of two teams of workers excavating a water tunnel in Jerusalem.">Редкое свидетельство о встрече двух групп рабочих, прокладывавших водный тоннель в Иерусалиме.</p><span class="source" data-en="Jerusalem · Istanbul Archaeological Museums">Иерусалим · Археологические музеи Стамбула</span><button class="details" data-artifact="siloam" type="button" data-en="Explore the object ↗">Изучить находку ↗</button></div></article>
+<article class="artifact" data-category="pu"><figure><img src="assets/punic.webp" alt="Пуническая надпись из Карфагена" loading="lazy" width="1400" height="681"></figure><div class="meta"><span class="caption" data-en="Punic · 3rd c. BCE">Пунический · III век до н. э.</span><h3 data-en="Carthaginian building inscription">Строительная надпись Карфагена</h3><p data-en="An inscription on dark limestone concerning building works in the city, evidence of the western Phoenician tradition.">Надпись на тёмном известняке о строительных работах в городе — свидетельство западной финикийской традиции.</p><span class="source" data-en="Carthage · Tunisia">Карфаген · Тунис</span><button class="details" data-artifact="punic" type="button" data-en="Explore the object ↗">Изучить находку ↗</button></div></article>
+<article class="artifact" data-category="ph"><figure class="wide"><img src="assets/phoenician.webp" alt="Финикийская известняковая стела, Валлетта" loading="lazy" width="550" height="1100"></figure><div class="meta"><span class="caption" data-en="Phoenician · 8th–6th c. BCE">Финикийский · VIII–VI века до н. э.</span><h3 data-en="Limestone stele">Известняковая стела</h3><p data-en="A Phoenician inscription displayed in the archaeological museum in Valletta, reflecting the script's Mediterranean reach.">Финикийская надпись из экспозиции археологического музея Валлетты показывает распространение письменности по Средиземноморью.</p><span class="source" data-en="National Museum of Archaeology · Valletta">Национальный музей археологии · Валлетта</span><button class="details" data-artifact="phoenician" type="button" data-en="Explore the object ↗">Изучить находку ↗</button></div></article>
+</div>
+<div class="quote"><div><p class="cap" data-en="Reading the first line · Mesha Stele">Читаем первую строку · стела Меши</p><p class="ph" dir="rtl" id="excerpt">𐤀𐤍𐤊 𐤌𐤔𐤏</p><p class="roman">ʾnk mšʿ · <a href="https://themoabitestone.com/" target="_blank" rel="noopener" data-en="Transcription ↗">Транскрипция ↗</a></p></div><div><p class="quote-translation" data-en="“I am Mesha.”">«Я — Меша».</p><p class="note" data-en="A short attested Moabite excerpt, represented in normalized Unicode letterforms rather than the original stone's exact shapes.">Краткий засвидетельствованный моавитский фрагмент, переданный нормализованными знаками Unicode, а не точным рисунком букв оригинала.</p></div></div>
+</div>
+</section>
+<section class="section dark" id="alphabet">
+<div class="wrap">
+<div class="section-head"><div><p class="cap gold" data-en="Typography laboratory">Типографическая лаборатория</p><h2 data-en="22 signs. A world of writing.">22 знака. Целый мир письма.</h2></div><p data-en="Explore each letter of the Phoenician alphabet—a consonantal writing system read from right to left. Select letters to inspect their Unicode values and build your own text.">Исследуйте каждую букву финикийского алфавита — консонантной письменности справа налево. Выбирайте знаки, изучайте их коды Unicode и создавайте собственные строки.</p></div>
+<div class="workbench"><div class="letters" id="letters" aria-label="Финикийский алфавит"></div><aside class="inspector" aria-label="Информация о выбранной букве"><div class="inspect-symbol ph" id="selected-glyph">𐤀</div><div><p class="cap gold" id="letter-index">01 / 22</p><h3 id="letter-name">ʾAlp</h3></div><dl class="inspect-data"><div><dt data-en="Transliteration">Транслитерация</dt><dd id="letter-trans">ʾ</dd></div><div><dt>Unicode</dt><dd id="letter-code">U+10900</dd></div><div><dt data-en="Hebrew counterpart">Соответствие в иврите</dt><dd id="letter-hebrew" dir="rtl">א</dd></div><div><dt data-en="Conventional value">Условное значение</dt><dd id="letter-sound">ʔ</dd></div></dl><button class="btn btn-primary" id="add-letter" type="button"><span data-en="Add to text">Добавить в текст</span> +</button></aside></div>
+<div class="composer"><div class="composer-header"><div><h3 data-en="Create a line of your own">Создайте свою строку</h3><p data-en="This is a character composer, not a translator. Letterforms are normalized Unicode glyphs.">Это конструктор знаков, не переводчик. Используются нормализованные глифы Unicode.</p></div><span class="cap gold" dir="ltr">RTL ←</span></div><textarea class="ph" id="composition" dir="rtl" aria-label="Финикийский текст" spellcheck="false" rows="2"></textarea><div class="tools"><button class="tool" data-action="space" type="button" data-en="Space">Пробел</button><button class="tool" data-action="separator" type="button" data-en="Word separator ·">Разделитель ·</button><button class="tool" data-action="backspace" type="button" data-en="Delete last">Удалить последний</button><button class="tool" data-action="clear" type="button" data-en="Clear">Очистить</button><button class="tool" data-action="sample" type="button" data-en="Mesha example">Пример Меши</button><button class="btn btn-primary" id="copy" type="button" data-en="Copy text">Копировать текст</button></div><p id="compose-status" aria-live="polite"></p><div class="fontcheck"><span id="glyph-status" role="status" data-en="Checking local font…">Проверка локального шрифта…</span><button id="font-check" type="button" data-en="Recheck glyphs">Перепроверить глифы</button></div></div>
+<p class="note" data-en="The proposed sound values are conventional scholarly approximations. The exact ancient pronunciation of many letters and words remains uncertain. Unicode values follow the official Phoenician chart.">Звуковые значения — общепринятые научные приближения. Точное древнее произношение многих букв и слов остаётся неопределённым. Коды сверены с официальной таблицей Unicode.</p>
+</div>
+</section>
+<section class="section paper" id="sources"><div class="wrap">
+<div class="section-head"><div><p class="cap" data-en="Research & reference">Исследование и справка</p><h2 data-en="Knowledge with sources">Знание с источниками</h2></div><p data-en="KANAAN is an independent digital cultural project. It distinguishes attested inscriptions from editorial interpretations and modern typographic examples. It is not a substitute for scholarly editions.">KANAAN — независимый цифровой культурный проект. Мы отделяем засвидетельствованные надписи от редакционных интерпретаций и современных типографических примеров. Проект не заменяет научные издания.</p></div>
+<div class="sources"><div class="source-list">
+<a href="https://doi.org/10.1017/CBO9780511486890.008" target="_blank" rel="noopener"><div>D. Pardee · Canaanite dialects <span>Cambridge University Press</span></div>↗</a>
+<a href="https://sites.utexas.edu/scripts/files/2020/10/2019-AWW-The-Canaanite-Languages.pdf" target="_blank" rel="noopener"><div>A. M. Wilson-Wright · The Canaanite Languages <span>University of Texas</span></div>↗</a>
+<a href="https://www.unicode.org/charts/PDF/U10900.pdf" target="_blank" rel="noopener"><div>Phoenician U+10900–U+1091F <span>The Unicode Standard</span></div>↗</a>
+<a href="https://resources.metmuseum.org/resources/metpublications/pdf/Assyria_to_Iberia_at_the_Dawn_of_the_Classical_Age.pdf" target="_blank" rel="noopener"><div>Assyria to Iberia at the Dawn of the Classical Age <span>The Metropolitan Museum of Art</span></div>↗</a>
+</div><div class="source-list">
+<a href="https://collections.louvre.fr/en/ark:/53355/cl010120339" target="_blank" rel="noopener"><div>Stèle de Mesha <span>Musée du Louvre</span></div>↗</a>
+<a href="https://www.posenlibrary.com/entry/siloam-inscription" target="_blank" rel="noopener"><div>The Siloam Inscription <span>Posen Library</span></div>↗</a>
+<a href="https://doi.org/10.1002/9781444338386.wbeah30244" target="_blank" rel="noopener"><div>A. Vacek · Ahiram of Byblos <span>Encyclopedia of Ancient History</span></div>↗</a>
+<a href="https://www.cambridge.org/core/books/abs/cambridge-ancient-history/greek-alphabetic-writing/E26EF87BAEDA11D809E7F88751C1BE43" target="_blank" rel="noopener"><div>L. H. Jeffery · Greek Alphabetic Writing <span>Cambridge Ancient History</span></div>↗</a>
+</div></div>
+<details class="credits"><summary data-en="Image credits and licenses">Фотографии и лицензии</summary><ul>
+<li>Ahiram — Matson Photo Service, 1936, Library of Congress; <a href="https://commons.wikimedia.org/wiki/File:Ahiram_sarcophag_from_Biblos_XIII-XBC.jpg">Public domain / Wikimedia Commons</a>.</li>
+<li>Mesha — Paterm, 2008; <a href="https://commons.wikimedia.org/wiki/File:Mesha_Stele_Louvre.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+<li>Siloam — Studentreader, 2009; <a href="https://commons.wikimedia.org/wiki/File:Siloaminscription-0095-20090829-large.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+<li>Punic inscription — Jamie Heath, 2019; <a href="https://commons.wikimedia.org/wiki/File:Carthago_exhibition_-_Slab_with_Punic_Inscription_(49340890592).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+<li>Phoenician stele — A.-K. D., 2024; <a href="https://commons.wikimedia.org/wiki/File:Phoenician_inscription_on_limestone_stele.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+<li data-en="Photos have been resized/compressed for the web. The hero uses CSS colour styling.">Фотографии уменьшены и сжаты для веба. На главной иллюстрации применена цветокоррекция CSS.</li>
+<li>Noto Sans Phoenician — <a href="assets/NOTO-LICENSE.txt">SIL Open Font License 1.1</a>.</li>
+</ul></details>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap"><a href="#top" class="brand" aria-label="KANAAN"><span class="mark ph" aria-hidden="true">𐤊</span><span class="wordmark">KANAAN</span></a><p data-en="Independent cultural and typographic project · KANAAN 2027 · Editorial MVP">Независимый культурный и типографический проект · KANAAN 2027 · Редакционный MVP</p><a class="soft" href="https://github.com/MaxSkachkov/ptsk2" target="_blank" rel="noopener">GitHub ↗</a></div></footer>
+<dialog id="artifact-dialog" aria-labelledby="dialog-title"><div class="dialog-body"><div class="dialog-top"><h2 id="dialog-title"></h2><button class="close" id="dialog-close" type="button" aria-label="Закрыть">×</button></div><img id="dialog-image" alt=""><p id="dialog-text"></p><p id="dialog-credit" class="dialog-credit"></p><div class="dialog-links"><a id="dialog-source" target="_blank" rel="noopener" data-en="Historical source ↗">Исторический источник ↗</a><a id="dialog-photo" target="_blank" rel="noopener" data-en="Original photograph and license ↗">Оригинал фото и лицензия ↗</a></div></div></dialog>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+let locale='ru';
+const labels={ru:{empty:'Сначала добавьте знаки.',copied:'Текст скопирован.',copyFail:'Не удалось скопировать. Выделите текст и скопируйте вручную.',invalid:'Оставлены только финикийские знаки, пробелы и переносы строк.',fontOk:'Локальный шрифт загружен. Проверка начертаний: пройдена.',fontWarn:'Не удалось подтвердить рендер всех букв. Проверьте шрифт или системный резерв.',checking:'Проверяем локальный шрифт…',close:'Закрыть',nav:'Главное меню',filter:'Фильтр по языку',alphabet:'Финикийский алфавит',compose:'Финикийский текст'},en:{empty:'Add some characters first.',copied:'Text copied.',copyFail:'Could not copy. Select the text and copy manually.',invalid:'Only Phoenician characters, spaces and newlines were retained.',fontOk:'Local font loaded. Glyph rendering check: passed.',fontWarn:'Could not confirm all letterforms. Check the font or system fallback.',checking:'Checking local font…',close:'Close',nav:'Main navigation',filter:'Filter by language',alphabet:'Phoenician alphabet',compose:'Phoenician text'}};
+const glyphs=[
+['ʾAlp','ʾ','א','ʔ'],['Bet','b','ב','b'],['Gaml','g','ג','g'],['Dalt','d','ד','d'],['He','h','ה','h'],['Waw','w','ו','w'],['Zayn','z','ז','z'],['Ḥet','ḥ','ח','ħ'],['Ṭet','ṭ','ט','tˤ'],['Yod','y','י','j'],['Kap','k','כ','k'],['Lamd','l','ל','l'],['Mem','m','מ','m'],['Nun','n','נ','n'],['Semk','s','ס','s'],['ʿAyn','ʿ','ע','ʕ'],['Pe','p','פ','p'],['Ṣade','ṣ','צ','sˤ'],['Qop','q','ק','q'],['Rosh','r','ר','r'],['Shin','š','ש','ʃ'],['Taw','t','ת','t']
+].map((x,i)=>({name:x[0],trans:x[1],heb:x[2],sound:x[3],ch:String.fromCodePoint(0x10900+i),code:'U+'+(0x10900+i).toString(16).toUpperCase()}));
+const artifactData={
+ahiram:{ru:'Саркофаг Ахирама',en:'Sarcophagus of Ahiram',desc:['Надпись найдена на саркофаге в царском некрополе Библа в 1923 году. В ней упоминаются Ахирам и его сын Иттобал, названный царём. Датировка памятника и надписи остаётся предметом научной дискуссии.','The inscribed sarcophagus was discovered in the royal necropolis of Byblos in 1923. It mentions Ahiram and his son Ittobaal, who is designated king. The date of the monument and inscription remains debated.'],source:'https://doi.org/10.1002/9781444338386.wbeah30244',photo:'Ahiram_sarcophag_from_Biblos_XIII-XBC.jpg',credit:'Matson Photo Service, 1936 · Public domain · Wikimedia Commons'},
+mesha:{ru:'Стела Меши',en:'Mesha Stele',desc:['Стела из Дибана в современном Иорданском королевстве относится к IX веку до н. э. Моавитский текст описывает деяния царя Меши. Лувр хранит памятник под номером AO 5066; часть стелы была восстановлена из фрагментов.','The stele from Dhiban in present-day Jordan dates to the ninth century BCE. Its Moabite text recounts King Mesha’s deeds. The Louvre holds it as AO 5066; portions of the monument were reconstructed from fragments.'],source:'https://collections.louvre.fr/en/ark:/53355/cl010120339',photo:'Mesha_Stele_Louvre.JPG',credit:'Paterm, 2008 · CC BY-SA 4.0 · Wikimedia Commons'},
+siloam:{ru:'Силоамская надпись',en:'Siloam Inscription',desc:['Надпись описывает заключительный этап проходки тоннеля, когда две группы рабочих встретились под землёй. Обычно её относят к концу VIII века до н. э.; в отличие от царских монументов, здесь внимание уделено работе людей.','The inscription records the final breakthrough when two teams of workers met underground. It is commonly dated to the late eighth century BCE; unusually, its focus is the workers’ achievement rather than a royal account.'],source:'https://www.posenlibrary.com/entry/siloam-inscription',photo:'Siloaminscription-0095-20090829-large.jpg',credit:'Studentreader, 2009 · CC BY-SA 3.0 · Wikimedia Commons'},
+punic:{ru:'Строительная надпись Карфагена',en:'Carthaginian building inscription',desc:['Плита из тёмного известняка, согласно каталожному описанию фотографии, относится к III веку до н. э. и посвящена строительным работам. Полный текст и перевод пока не включены в KANAAN.','According to the photograph’s catalogue description, this dark limestone slab dates to the third century BCE and concerns building works. A full transcription and translation are not yet included in KANAAN.'],source:'https://commons.wikimedia.org/wiki/File:Carthago_exhibition_-_Slab_with_Punic_Inscription_(49340890592).jpg',photo:'Carthago_exhibition_-_Slab_with_Punic_Inscription_(49340890592).jpg',credit:'Jamie Heath, 2019 · CC BY 2.0 · Wikimedia Commons'},
+phoenician:{ru:'Известняковая стела',en:'Limestone stele',desc:['По описанию музейной фотографии, финикийская надпись датируется VIII–VI веками до н. э. и экспонируется в Валлетте. Точное чтение и музейный инвентарный номер требуют дополнительной проверки.','The museum photograph identifies this Phoenician inscription as dating to the eighth–sixth centuries BCE and displayed in Valletta. Its exact reading and museum inventory number require further verification.'],source:'https://commons.wikimedia.org/wiki/File:Phoenician_inscription_on_limestone_stele.jpg',photo:'Phoenician_inscription_on_limestone_stele.jpg',credit:'A.-K. D., 2024 · CC BY-SA 4.0 · Wikimedia Commons'}
+};
+let current=0,opened=null,selectedFilter='all',fontState='checking';
+const translatable=$$('[data-en]').map(el=>({el,ru:el.textContent,en:el.dataset.en}));
+function say(key){$('#compose-status').textContent=labels[locale][key]}
+function applyLanguage(next){
+locale=next==='en'?'en':'ru';document.documentElement.lang=locale;document.title=locale==='en'?'KANAAN — Canaanite languages & the heritage of writing':'KANAAN — Ханаанские языки и наследие письма';
+translatable.forEach(({el,ru,en})=>el.textContent=locale==='en'?en:ru);
+['ru','en'].forEach(x=>$('#'+x).setAttribute('aria-pressed',String(x===locale)));
+$('#nav').setAttribute('aria-label',labels[locale].nav);$('.filters').setAttribute('aria-label',labels[locale].filter);$('#letters').setAttribute('aria-label',labels[locale].alphabet);$('#composition').setAttribute('aria-label',labels[locale].compose);$('#dialog-close').setAttribute('aria-label',labels[locale].close);
+$('#glyph-status').textContent=labels[locale][fontState];$('#compose-status').textContent='';
+if(opened)fillDialog(opened);
+try{localStorage.setItem('kanaan-language',locale)}catch(e){}
+}
+['ru','en'].forEach(x=>$('#'+x).addEventListener('click',()=>applyLanguage(x)));
+$('#menu').addEventListener('click',()=>{let open=$('#nav').classList.toggle('open');$('#menu').setAttribute('aria-expanded',String(open))});
+$$('#nav a').forEach(a=>a.addEventListener('click',()=>{$('#nav').classList.remove('open');$('#menu').setAttribute('aria-expanded','false')}));
+window.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#nav').classList.remove('open');$('#menu').setAttribute('aria-expanded','false')}});
+$$('.filter').forEach(btn=>btn.addEventListener('click',()=>{selectedFilter=btn.dataset.filter;$$('.filter').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));$$('.artifact').forEach(a=>a.hidden=selectedFilter!=='all'&&a.dataset.category!==selectedFilter)}));
+let opener=null;
+function fillDialog(key){const a=artifactData[key];$('#dialog-title').textContent=a[locale];$('#dialog-image').src='assets/'+key+'.webp';$('#dialog-image').alt=a[locale];$('#dialog-text').textContent=a.desc[locale==='ru'?0:1];$('#dialog-credit').textContent=a.credit;$('#dialog-source').href=a.source;$('#dialog-photo').href='https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(a.photo)}
+$$('[data-artifact]').forEach(b=>b.addEventListener('click',()=>{opened=b.dataset.artifact;opener=b;fillDialog(opened);$('#artifact-dialog').showModal();$('#dialog-close').focus()}));
+$('#dialog-close').addEventListener('click',()=>$('#artifact-dialog').close());
+$('#artifact-dialog').addEventListener('click',e=>{if(e.target===$('#artifact-dialog'))$('#artifact-dialog').close()});
+$('#artifact-dialog').addEventListener('close',()=>{opened=null;if(opener)opener.focus()});
+function selectGlyph(i){current=i;let g=glyphs[i];$('#selected-glyph').textContent=g.ch;$('#letter-index').textContent=String(i+1).padStart(2,'0')+' / 22';$('#letter-name').textContent=g.name;$('#letter-trans').textContent=g.trans;$('#letter-code').textContent=g.code;$('#letter-hebrew').textContent=g.heb;$('#letter-sound').textContent=g.sound;$$('.glyph').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))}
+glyphs.forEach((g,i)=>{const b=document.createElement('button');b.type='button';b.className='glyph';b.setAttribute('aria-label',g.name+' · '+g.code);b.setAttribute('aria-pressed','false');const s=document.createElement('span');s.className='ph';s.textContent=g.ch;const t=document.createElement('span');t.className='trans';t.textContent=g.trans;b.append(s,t);b.addEventListener('click',()=>selectGlyph(i));b.addEventListener('dblclick',()=>insert(g.ch));$('#letters').appendChild(b)});selectGlyph(0);
+const composition=$('#composition');let start=0,end=0;
+function rememberSelection(){start=composition.selectionStart;end=composition.selectionEnd}
+['click','keyup','select','input'].forEach(ev=>composition.addEventListener(ev,rememberSelection));
+function insert(t){let v=composition.value;composition.value=v.slice(0,start)+t+v.slice(end);start=end=start+t.length;composition.setSelectionRange(start,end);$('#compose-status').textContent=''}
+composition.addEventListener('input',()=>{let old=composition.value,oldPos=composition.selectionStart,clean=old.replace(/[^\u{10900}-\u{1091B}\u{1091F}\s]/gu,'');if(clean!==old){const cleanPos=old.slice(0,oldPos).replace(/[^\u{10900}-\u{1091B}\u{1091F}\s]/gu,'').length;composition.value=clean;composition.setSelectionRange(cleanPos,cleanPos);say('invalid')}rememberSelection()});
+$('#add-letter').addEventListener('click',()=>insert(glyphs[current].ch));
+$$('[data-action]').forEach(b=>b.addEventListener('click',()=>{switch(b.dataset.action){case'space':insert(' ');break;case'separator':insert('𐤟');break;case'backspace':{let v=composition.value;if(start!==end){insert('');break}let left=Array.from(v.slice(0,start));left.pop();let prefix=left.join('');composition.value=prefix+v.slice(end);start=end=prefix.length;composition.setSelectionRange(start,end);break}case'clear':composition.value='';start=end=0;break;case'sample':composition.value=$('#excerpt').textContent.trim();start=end=composition.value.length;break}$('#compose-status').textContent=''}));
+$('#copy').addEventListener('click',async()=>{if(!composition.value.trim()){say('empty');return}try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(composition.value);else{composition.focus();composition.select();if(!document.execCommand('copy'))throw Error('copy')}say('copied')}catch(e){say('copyFail')}});
+async function checkFont(){fontState='checking';$('#glyph-status').dataset.state='';$('#glyph-status').textContent=labels[locale][fontState];try{if(!document.fonts)throw Error('font API');const loaded=await document.fonts.load('64px Phoenician',glyphs.map(g=>g.ch).join(''));await document.fonts.ready;const canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');ctx.font='64px Phoenician, monospace';let widths=glyphs.map(g=>ctx.measureText(g.ch).width);fontState=loaded.some(f=>f.status==='loaded')&&widths.every(w=>w>0)&&new Set(widths.map(w=>w.toFixed(2))).size>1?'fontOk':'fontWarn'}catch(e){fontState='fontWarn'}$('#glyph-status').textContent=labels[locale][fontState];$('#glyph-status').dataset.state=fontState==='fontOk'?'ok':'warn'}
+$('#font-check').addEventListener('click',checkFont);
+let saved='ru';try{saved=localStorage.getItem('kanaan-language')||'ru'}catch(e){}applyLanguage(saved);checkFont();
+</script>
+</body></html>
